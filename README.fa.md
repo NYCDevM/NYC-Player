@@ -62,8 +62,8 @@
 
 آخرین نسخهٔ APK رو از صفحهٔ [**Releases**](../../releases/latest) بگیر:
 
-- **NYCPlayer-v2.4.4.apk** — نسخهٔ اصلی
-- **NYCPlayer-direct-v2.4.4.apk** — نسخهٔ مستقیم (کنار نسخهٔ اصلی نصب میشه)
+- **NYCPlayer-v2.4.5.apk** — نسخهٔ اصلی
+- **NYCPlayer-direct-v2.4.5.apk** — نسخهٔ مستقیم (کنار نسخهٔ اصلی نصب میشه)
 
 ### نصب
 
