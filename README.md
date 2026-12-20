@@ -10,7 +10,7 @@ Stream a huge music archive, shape every pixel of the interface, and make the pl
 [فارسی](README.fa.md) · [Download](../../releases/latest)
 
 ![Platform](https://img.shields.io/badge/platform-Android%207.0%2B-brightgreen)
-![Version](https://img.shields.io/badge/version-2.4.4-blue)
+![Version](https://img.shields.io/badge/version-2.4.5-blue)
 ![Language](https://img.shields.io/badge/UI-Persian%20%2F%20RTL-orange)
 
 </div>
@@ -64,8 +64,8 @@ Not just colors — **every element, individually**:
 
 Get the latest APK from the [**Releases**](../../releases/latest) page:
 
-- **NYCPlayer-v2.4.4.apk** — main version
-- **NYCPlayer-direct-v2.4.4.apk** — direct version (installs alongside the main one)
+- **NYCPlayer-v2.4.5.apk** — main version
+- **NYCPlayer-direct-v2.4.5.apk** — direct version (installs alongside the main one)
 
 ### Install
 
